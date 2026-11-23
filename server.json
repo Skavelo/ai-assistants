@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.skavelo/skavelo",
+  "title": "Skavelo",
+  "description": "Set up Skavelo, the AI guide for your web app, from your AI assistant. Signs in with OAuth.",
+  "version": "1.0.0",
+  "websiteUrl": "https://skavelo.com/features/ai-assistants",
+  "repository": {
+    "url": "https://github.com/Skavelo/ai-assistants",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://files.skavelo.com/assets/skavelo-logo-kit/skavelo-favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://files.skavelo.com/assets/skavelo-logo-kit/skavelo-app-icon.png", "mimeType": "image/png", "sizes": ["150x150"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.skavelo.com/mcp"
+    }
+  ]
+}
