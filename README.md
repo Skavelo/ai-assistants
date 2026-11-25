@@ -1,5 +1,7 @@
 # Skavelo for AI assistants: MCP server, skills and Claude Code plugin
 
+[![mcptry](https://mcptry.com/badge/com.skavelo/skavelo)](https://mcptry.com/servers/com.skavelo/skavelo)
+
 [Skavelo](https://skavelo.com) is an AI guide for web products: it learns your app on its own, answers your users' questions inside it, and shows them the way on their own screen.
 
 This repository connects your AI assistant to Skavelo and teaches it the common setup jobs.
