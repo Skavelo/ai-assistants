@@ -7,10 +7,11 @@
 This repository connects your AI assistant to Skavelo and teaches it the common setup jobs.
 
 - **The MCP server:** `https://api.skavelo.com/mcp`, with OAuth sign-in. The first time you use it, Skavelo opens in your browser so you can approve the connection.
-- **Five skills:**
+- **Six skills:**
 
 | Skill | What it does |
 | --- | --- |
+| `skavelo-setup` | Sets up Skavelo in a web app from the codebase: creates the agent, adds the app and docs, gets the test account through a link, adds the widget to the code, creates lookups, actions and offers, and starts learning |
 | `skavelo-needs-attention` | Works through answers users rated not helpful, questions Skavelo couldn't answer and reported problems, and fixes each with a note, walkthrough or playbook |
 | `skavelo-skills-from-openapi` | Turns an OpenAPI or Swagger spec into lookups and actions, created switched off |
 | `skavelo-walkthroughs` | Writes and improves walkthroughs from the product map, and offers them at the right moment |
@@ -24,7 +25,7 @@ This repository connects your AI assistant to Skavelo and teaches it the common 
 /plugin install skavelo@skavelo
 ```
 
-Then run `/mcp`, choose **skavelo** and sign in. Ask something like "Review my Skavelo agent."
+Then run `/mcp`, choose **skavelo** and sign in. Ask "Set up Skavelo in this app", or something like "Review my Skavelo agent."
 
 ## Cursor
 
