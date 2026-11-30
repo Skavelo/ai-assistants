@@ -1,6 +1,6 @@
 {
   "name": "skavelo",
-  "description": "Set up Skavelo, the AI guide for web products, from Cursor: connects Skavelo's MCP server and adds skills for Needs attention, walkthroughs, playbooks, API lookups and reviewing an agent.",
+  "description": "Set up Skavelo, the AI guide for web products, from Cursor: connects Skavelo's MCP server and adds skills for setting Skavelo up in your app, Needs attention, walkthroughs, playbooks, API lookups and reviewing an agent.",
   "version": "1.0.0",
   "author": {
     "name": "Skavelo"
