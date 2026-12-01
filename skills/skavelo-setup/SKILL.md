@@ -60,7 +60,7 @@ Change nothing else. Reference: https://help.skavelo.com/llms.mdx/docs/installin
 `list_skills` first, and skip anything that already exists.
 
 - **Lookups:** up to 5 API routes the app's own pages call to read the signed-in user's records, for the questions users ask most. `create_skill` with kind `lookup`, method `GET`, the path with `{placeholders}`, a description saying what the data contains and which questions it answers, and an example in each input's description. For Supabase: `/rest/v1/<table>?select=<columns>` with filters in the path, like `status=eq.{status}`.
-- **Actions:** up to 3 common changes to one record, like changing a status or sending a reminder. For each that needs an ID, make sure a lookup finds the record by name. Never delete data, take payments or change billing.
+- **Actions:** up to 3 common changes to one record, like changing a status or sending a reminder. One action per kind of change: a single "Change a project's status" with the status as an input, not one action per status. For each that needs an ID, make sure a lookup finds the record by name. Never delete data, take payments or change billing.
 
 If the app has an OpenAPI file, `preview_skills_from_openapi` gives a head start.
 
