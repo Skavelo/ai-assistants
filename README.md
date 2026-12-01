@@ -47,7 +47,7 @@ GitHub Copilot in VS Code reads this plugin as it is. Run **Chat: Install Plugin
 gemini extensions install https://github.com/Skavelo/ai-assistants
 ```
 
-Then start Gemini CLI and run `/mcp auth skavelo` to sign in.
+Then start Gemini CLI and run `/mcp auth skavelo` to sign in. Gemini CLI needs a Google Workspace or Google Cloud account; with a personal Google account, use Antigravity below.
 
 ## Antigravity
 
@@ -72,11 +72,12 @@ Antigravity shows a code after you approve the connection in Skavelo; paste it b
 ## Codex
 
 ```
-codex mcp add skavelo --url https://api.skavelo.com/mcp
+codex plugin marketplace add Skavelo/ai-assistants
+codex plugin add skavelo@skavelo
 codex mcp login skavelo
 ```
 
-The Codex CLI, IDE extension and the ChatGPT desktop app share this setup.
+The plugin adds the skills and the connection. To connect without the skills, run `codex mcp add skavelo --url https://api.skavelo.com/mcp` instead of the first two commands. The Codex CLI, IDE extension and the ChatGPT desktop app share this setup.
 
 ## Windsurf (Devin Desktop)
 
